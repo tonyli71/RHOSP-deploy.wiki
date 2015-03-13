@@ -18,11 +18,11 @@ step 3:
 
 [root@ost5ha1 ~]# scp /var/lib/rabbitmq/.erlang.cookie root@ost5ha2:/var/lib/rabbitmq/.erlang.cookie
 
-[root@ost5ha2 ~]# **rabbitmqctl stop_app**
-[root@ost5ha2 ~]# **rabbitmqctl join_cluster rabbit@ost5ha1**
-[root@ost5ha2 ~]# **rabbitmqctl start_app**
-[root@ost5ha2 ~]# **rabbitmqctl cluster_status**
-[root@ost5ha2 ~]# **rabbitmqctl set_policy HA '^(?!amq\.).*' '{"ha-mode": "all"}'**
+[root@ost5ha2 ~]# **rabbitmqctl stop_app**<br>
+[root@ost5ha2 ~]# **rabbitmqctl join_cluster rabbit@ost5ha1**<br>
+[root@ost5ha2 ~]# **rabbitmqctl start_app**<br>
+[root@ost5ha2 ~]# **rabbitmqctl cluster_status**<br>
+[root@ost5ha2 ~]# **rabbitmqctl set_policy HA '^(?!amq\.).*' '{"ha-mode": "all"}'**<br>
 
 
 [root@ost5ha2 ~]# rabbitmqctl cluster_status
